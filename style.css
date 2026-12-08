@@ -1,0 +1,751 @@
+
+/* ==============================
+   DEEPWORDS MAIN STYLESHEET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f8fc;
+    color: #172033;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.background-glow {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: rgba(74, 108, 247, 0.07);
+    filter: blur(120px);
+    border-radius: 50%;
+    top: 100px;
+    left: -200px;
+    z-index: -1;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.85);
+    border-bottom: 1px solid #e9ecf3;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 800;
+    color: #172033;
+    letter-spacing: -1px;
+}
+
+.logo span,
+.footer-logo span {
+    color: #5272e9;
+}
+
+.header nav {
+    display: flex;
+    gap: 35px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #687185;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: #5272e9;
+}
+
+.header-tag {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+    color: #64718a;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.header-tag span {
+    width: 8px;
+    height: 8px;
+    background: #5272e9;
+    border-radius: 50%;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 75px;
+}
+
+.eyebrow {
+    color: #5272e9;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    color: #172033;
+    font-weight: 700;
+}
+
+.hero h1 span {
+    color: #5272e9;
+}
+
+.hero-description {
+    color: #7b8497;
+    max-width: 550px;
+    margin: 25px auto 0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+}
+
+
+/* ==============================
+   QUOTE CARD
+============================== */
+
+.quote-card {
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    border: 1px solid #e9ecf3;
+    box-shadow: 0 15px 50px rgba(30, 50, 100, 0.06);
+}
+
+.quote-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.quote-label {
+    color: #5272e9;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.quote-number {
+    color: #9aa3b4;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.quote-content {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.quote-icon {
+    font-family: Georgia, serif;
+    font-size: 90px;
+    color: #dce4ff;
+    line-height: 0.8;
+}
+
+.quote-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 20px auto;
+    color: #26344c;
+}
+
+.quote-line {
+    width: 55px;
+    height: 3px;
+    background: #5272e9;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+.author {
+    color: #8993a7;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   LANGUAGE
+============================== */
+
+.language-area {
+    border-top: 1px solid #edf0f5;
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.language-area label {
+    color: #737f95;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.language-area label i {
+    color: #5272e9;
+    font-size: 17px;
+    margin-right: 7px;
+}
+
+.language-area select {
+    padding: 12px 18px;
+    border: 1px solid #e0e5f0;
+    border-radius: 10px;
+    background: #f8f9fc;
+    color: #34415a;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+}
+
+
+/* ==============================
+   MEANING SECTION
+============================== */
+
+.meaning-section {
+    padding: 100px 0 50px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p,
+.profile-heading p {
+    color: #5272e9;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2,
+.profile-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #172033;
+}
+
+.meaning-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #fff;
+    border: 1px solid #e9ecf3;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.meaning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(30, 50, 100, 0.07);
+}
+
+.card-number {
+    font-size: 24px;
+    font-weight: 800;
+    color: #d9e1fa;
+}
+
+.card-content {
+    flex: 1;
+}
+
+.card-label {
+    font-size: 10px;
+    color: #5272e9;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 8px 0;
+    color: #27344c;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #7b8497;
+}
+
+.card-icon {
+    font-size: 26px;
+    color: #d9e1fa;
+}
+
+
+/* ==============================
+   WORD MEANINGS
+============================== */
+
+#words {
+    margin-top: 15px;
+    color: #6f7b91;
+    font-size: 14px;
+    line-height: 2;
+}
+
+#words span {
+    display: inline-block;
+    background: #f0f3ff;
+    padding: 5px 12px;
+    margin: 4px;
+    border-radius: 6px;
+}
+
+
+/* ==============================
+   ACTION BUTTONS
+============================== */
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.actions button {
+    padding: 14px 25px;
+    border-radius: 10px;
+    border: none;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copy-btn {
+    background: #5272e9;
+    color: white;
+}
+
+.share-btn {
+    background: #e9edff;
+    color: #5272e9;
+}
+
+.actions button:hover {
+    transform: translateY(-3px);
+}
+
+#message {
+    text-align: center;
+    color: #5272e9;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   ADMIN PROFILE SECTION
+============================== */
+
+.admin-profile {
+    padding: 100px 8%;
+    background: #ffffff;
+    margin-top: 70px;
+}
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.profile-heading span {
+    display: block;
+    color: #8993a7;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* PROFILE CARD */
+
+.profile-card {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background: #f8f9fc;
+    border: 1px solid #e8ecf4;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 20px 55px rgba(30, 50, 100, 0.07);
+}
+
+
+/* PROFILE IMAGE */
+
+.profile-image {
+    min-height: 470px;
+    position: relative;
+    overflow: hidden;
+    background: #e8ecf4;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.profile-card:hover .profile-image img {
+    transform: scale(1.04);
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(15, 25, 50, 0.15),
+        transparent 40%
+    );
+    pointer-events: none;
+}
+
+
+/* PROFILE INFORMATION */
+
+.profile-info {
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.admin-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e9edff;
+    color: #5272e9;
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    width: fit-content;
+    margin-bottom: 22px;
+}
+
+.admin-badge i {
+    font-size: 13px;
+}
+
+.profile-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #172033;
+    margin-bottom: 10px;
+}
+
+.profile-info h4 {
+    color: #5272e9;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.profile-divider {
+    width: 55px;
+    height: 3px;
+    background: #5272e9;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.profile-info p {
+    font-size: 14px;
+    line-height: 2;
+    color: #758096;
+    margin-bottom: 30px;
+}
+
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 15px 22px;
+    border-radius: 10px;
+    background: #20b875;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.whatsapp-contact:hover {
+    background: #159b61;
+    transform: translateY(-3px);
+}
+
+.whatsapp-contact .arrow {
+    font-size: 12px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background: #172033;
+    color: white;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+footer > p {
+    color: #a3aec2;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.footer-line {
+    width: 80%;
+    max-width: 500px;
+    height: 1px;
+    background: #35415a;
+    margin: 30px auto;
+}
+
+footer .copyright {
+    font-size: 11px;
+    color: #7d8aa3;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header nav {
+        gap: 18px;
+    }
+
+    .header nav a {
+        font-size: 12px;
+    }
+
+    .header-tag {
+        display: none;
+    }
+
+    .hero {
+        padding: 75px 20px 55px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .quote-card {
+        padding: 25px 18px;
+    }
+
+    .quote-content {
+        padding: 40px 5px;
+    }
+
+    .quote-content h2 {
+        font-size: 25px;
+    }
+
+    .quote-top {
+        flex-wrap: wrap;
+    }
+
+    .language-area {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .meaning-section {
+        padding-top: 70px;
+    }
+
+    .section-heading h2,
+    .profile-heading h2 {
+        font-size: 29px;
+    }
+
+    .meaning-card {
+        padding: 22px 15px;
+        gap: 14px;
+    }
+
+    .card-number {
+        font-size: 19px;
+    }
+
+    .card-content h3 {
+        font-size: 19px;
+    }
+
+    .card-icon {
+        font-size: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+
+    .admin-profile {
+        padding: 75px 5%;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-image {
+        height: 430px;
+        min-height: 0;
+    }
+
+    .profile-info {
+        padding: 35px 25px;
+    }
+
+    .profile-info h2 {
+        font-size: 30px;
+    }
+
+    .whatsapp-contact {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .header nav {
+        gap: 12px;
+    }
+
+    .header nav a {
+        font-size: 11px;
+    }
+
+    .profile-image {
+        height: 360px;
+    }
+
+    .profile-info {
+        padding: 30px 20px;
+    }
+
+    .profile-info h2 {
+        font-size: 27px;
+    }
+
+    .quote-content h2 {
+        font-size: 22px;
+    }
+
+}
